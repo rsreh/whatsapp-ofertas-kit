@@ -12,13 +12,13 @@
     "sync-core": "node ../../scripts/sync-core.mjs ."
   },
   "dependencies": {
-    "next": "16.4.5",
-    "react": "19.3.0",
-    "react-dom": "19.3.0"
+    "next": "16.4.6",
+    "react": "19.3.1",
+    "react-dom": "19.3.1"
   },
   "devDependencies": {
     "@types/node": "^22.10.2",
-    "@types/react": "^19.0.2",
+    "@types/react": "^19.3.3",
     "@types/react-dom": "^19.0.2",
     "typescript": "^5.7.2"
   }
